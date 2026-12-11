@@ -1,5 +1,10 @@
-{
-  "version": "27.20",
-  "exp_days": 1825,
-  "download": "https://t.me/TMWhatsAppOffical"
-}
+[
+  {
+    "version": "1.1",
+    "date": "31-12-2027"
+  },
+  {
+    "version": "1.2",
+    "date": "31-12-2028"
+  }
+]
